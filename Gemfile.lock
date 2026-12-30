@@ -92,7 +92,6 @@ DEPENDENCIES
   csv (>= 3.4)
   http_parser.rb (~> 0.6.0)
   jekyll (~> 4.3.2)
-  jekyll-feed (~> 0.12)
   just-the-docs
   logger (>= 1.7)
   minima (~> 2.5)
